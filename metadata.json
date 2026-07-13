@@ -1,0 +1,6 @@
+{
+  "name": "naazcalc",
+  "description": "A free online tool to calculate percentages, percentage increases, and decreases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
